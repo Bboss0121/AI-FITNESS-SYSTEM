@@ -10,3 +10,7 @@ __pycache__/
 # IDE files
 .vscode/
 .idea/
+.gradio/
+*.pem
+*.db
+.ipynb_checkpoints/

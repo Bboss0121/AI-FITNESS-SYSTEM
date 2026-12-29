@@ -1,0 +1,8 @@
+flask
+pandas
+joblib
+tensorflow
+pulp
+mcp
+smolagents
+litellm
